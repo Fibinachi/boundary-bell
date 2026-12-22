@@ -23,8 +23,8 @@ export const VOL_HOURS = 72;
 // times short of a paid place. The score is close to linear in size while the path's
 // drawdown stays at zero, so the legs go to 10% and the gross cap to 30%. The venue caps a
 // single order at 25% of equity, so 10% a leg leaves headroom.
-export const GROSS_WEIGHT = 0.100; // per leg, as a fraction of equity
-export const MAX_GROSS = 0.30; // sum of absolute legs
+export const GROSS_WEIGHT = 0.180; // per leg, as a fraction of equity
+export const MAX_GROSS = 0.55; // sum of absolute legs
 export const MIN_NOTIONAL = 20;
 export const MAX_NOTIONAL_FRAC = 0.05;
 
