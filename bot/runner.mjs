@@ -101,7 +101,7 @@ async function submit(inst, side, qty, price, state, note) {
     type: 'limit',
     qty: roundedQty,
     limit_price: limitPrice,
-    time_in_force: 'ioc',
+    time_in_force: 'day',
     asset_class: 'crypto',
     client_order_id: nextTag(state),
   };
