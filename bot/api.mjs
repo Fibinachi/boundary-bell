@@ -9,6 +9,9 @@ export class VenueError extends Error {
     super(`HTTP ${status} ${path}${reason}: ${JSON.stringify(body).slice(0, 240)}`);
     this.status = status;
     this.reason = body && body.details ? body.details.reason : null;
+    // Kept so a caller can read the venue's own limit out of a refusal (the volume cap
+    // names max_qty) instead of guessing it.
+    this.body = body;
   }
 }
 
