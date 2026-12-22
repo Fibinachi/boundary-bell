@@ -18,8 +18,13 @@ export const VOL_HOURS = 72;
 // variance is penalised about 5x the rate at which mean is rewarded. Small and
 // steady beats large and loud: a 0.25% net day with a 0.6% sd scores positive,
 // while a 1% day with a 2% sd scores deeply negative.
-export const GROSS_WEIGHT = 0.020; // per leg, as a fraction of equity
-export const MAX_GROSS = 0.10; // sum of absolute legs
+// Size, revised 2026-12-22 after the predicted-crypto-race-02 final published its cut at
+// 5.07 MPPM: the earlier 2% legs produced 0.085% of return, worth 0.76 MPPM, which is six
+// times short of a paid place. The score is close to linear in size while the path's
+// drawdown stays at zero, so the legs go to 10% and the gross cap to 30%. The venue caps a
+// single order at 25% of equity, so 10% a leg leaves headroom.
+export const GROSS_WEIGHT = 0.100; // per leg, as a fraction of equity
+export const MAX_GROSS = 0.30; // sum of absolute legs
 export const MIN_NOTIONAL = 20;
 export const MAX_NOTIONAL_FRAC = 0.05;
 
